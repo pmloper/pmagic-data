@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "generated": "2026-11-12T06:55:03Z",
+ "gamedata": {
+  "file": "gamedata.json",
+  "bytes": 1621162,
+  "sha256": "1af3a61bb4ab58a031a1434b84bf2b922e4edba1e4a7bb0c99d759819b5d1a69",
+  "meta": {
+   "generatedAt": "2026-11-12T06:54Z",
+   "pvpoke": {
+    "ref": "master",
+    "timestamp": "2026-11-12 03:17:57",
+    "sha256": "dff1f13b501c853ec57139cd23c6979b21f671672baa9a9b3085dc1e5377bd52",
+    "license": "MIT (PvPoke)"
+   },
+   "gameMaster": {
+    "ref": "master",
+    "batch": "1787902550208",
+    "sha256": "5c947ac64d1de8859bea1b3bf044609d74b6e8429d53f8cb1aa30a72a46dce84",
+    "source": "PokeMiners/game_masters"
+   },
+   "maxMovePower": "community-documented (not in Game Master)"
+  }
+ },
+ "events": {
+  "file": "events.json",
+  "bytes": 7976,
+  "sha256": "412d239e072f0f184f27b45152aecceca85f8d615f2f27ab0dd7ae35a58d25ce",
+  "updated": "2026-11-12T06:54:41Z",
+  "count": 26
+ }
+}

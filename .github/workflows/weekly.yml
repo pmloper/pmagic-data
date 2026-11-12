@@ -1,0 +1,34 @@
+name: weekly data
+on:
+  schedule:
+    # Sundays 23:00 UTC = 6 pm US Eastern (7 pm during daylight saving time).
+    - cron: "0 23 * * 0"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: weekly-data
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Game data (PvPoke + Pokémon GO Game Master)
+        run: python3 scripts/update-gamedata.py
+      - name: Events for the next two weeks (LeekDuck via ScrapedDuck)
+        run: python3 scripts/update-events.py
+      - name: Manifest
+        run: python3 scripts/write-manifest.py
+      - name: Commit if anything changed
+        run: |
+          git config user.name "pmagic-data bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet -- data/gamedata.json data/events.json; then
+            echo "No changes"
+          else
+            git commit -m "Weekly data $(date -u +%Y-%m-%d)"
+            git push
+          fi

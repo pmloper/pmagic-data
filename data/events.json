@@ -1,6 +1,6 @@
 {
  "source": "LeekDuck via ScrapedDuck",
- "updated": "2026-11-16T02:33:01Z",
+ "updated": "2026-11-23T03:30:03Z",
  "events": [
   {
    "name": "Twilight Trails",
@@ -24,50 +24,12 @@
    "link": "https://leekduck.com/events/go-pass-november-2026/"
   },
   {
-   "name": "GO Wild Area: Gigantamax Machamp Power Up! Timed Research",
-   "type": "timed-research",
-   "start": "2026-11-06T10:00:00.000",
-   "end": "2026-11-15T23:59:00.000",
-   "link": "https://leekduck.com/events/go-wild-area-gigantamax-machamp-power-up-timed-research/"
-  },
-  {
-   "name": "Great League, Ultra League: Mega Edition, and 2026 GO LAIC Cup | Twilight Trails",
-   "type": "go-battle-league",
-   "start": "2026-11-10T21:00:00.000Z",
-   "end": "2026-11-17T21:00:00.000Z",
-   "link": "https://leekduck.com/events/gbl-twilight-trails_great-league_ultra-league-mega-edition_2026-go-laic-cup/"
-  },
-  {
-   "name": "Pokémon GO Wild Area 2026: Global",
-   "type": "wild-area",
-   "start": "2026-11-14T10:00:00.000",
-   "end": "2026-11-15T18:00:00.000",
-   "link": "https://leekduck.com/events/pokemon-go-wild-area-2026-global/"
-  },
-  {
-   "name": "Minior Showers: Leonids 2026",
-   "type": "event",
-   "start": "2026-11-14T17:00:00.000",
-   "end": "2026-11-19T23:59:00.000",
-   "link": "https://leekduck.com/events/minior-showers-leonids-2026/"
-  },
-  {
-   "name": "Max Monday: Pokémon to be announced",
-   "type": "max-mondays",
-   "start": "2026-11-16T06:00:00.000",
-   "end": "2026-11-16T21:00:00.000",
-   "link": "https://leekduck.com/events/max-mondays-2026-11-16/"
-  },
-  {
    "name": "Cresselia and Darkrai in 5-star Raid Battles",
    "type": "raid-battles",
    "start": "2026-11-16T06:00:00.000",
    "end": "2026-11-24T22:00:00.000",
    "link": "https://leekduck.com/events/cresselia-darkrai-in-5-star-raid-battles-november-2026/",
-   "bosses": [
-    "Cresselia",
-    "Darkrai"
-   ]
+   "bosses": []
   },
   {
    "name": "Mega Banette in Mega Raids",
@@ -97,11 +59,11 @@
    "link": "https://leekduck.com/events/dynamax-trails-2026/"
   },
   {
-   "name": "Cresselia and Darkrai Raid Hour",
-   "type": "raid-hour",
-   "start": "2026-11-18T18:00:00.000",
-   "end": "2026-11-18T19:00:00.000",
-   "link": "https://leekduck.com/events/raidhour20261118/"
+   "name": "Pokémon GO and Duolingo Timed Research",
+   "type": "timed-research",
+   "start": "2026-11-17T10:00:00.000",
+   "end": "2026-12-31T23:59:00.000",
+   "link": "https://leekduck.com/events/duolingo-timed-research-2026/"
   },
   {
    "name": "Ultra League, Master League: Mega Edition, and 2026 GO LAIC Cup | Twilight Trails",
@@ -111,56 +73,11 @@
    "link": "https://leekduck.com/events/gbl-twilight-trails_ultra-league_master-league-mega-edition_2026-go-laic-cup/"
   },
   {
-   "name": "Grookey, Scorbunny, and Sobble Spotlight Hour",
-   "type": "pokemon-spotlight-hour",
-   "start": "2026-11-19T18:00:00.000",
-   "end": "2026-11-19T19:00:00.000",
-   "link": "https://leekduck.com/events/pokemonspotlighthour2026-11-19/",
-   "spawns": [
-    "Grookey",
-    "Scorbunny",
-    "Sobble"
-   ],
-   "bonuses": [
-    "2× Catch Candy"
-   ]
-  },
-  {
-   "name": "Eternamax Eternatus Returns",
-   "type": "max-battles",
-   "start": "2026-11-21T11:00:00.000",
-   "end": "2026-11-21T14:00:00.000",
-   "link": "https://leekduck.com/events/eternamax-eternatus-max-battles-2026/"
-  },
-  {
-   "name": "Pawniard Community Day",
-   "type": "community-day",
-   "start": "2026-11-21T14:00:00.000",
-   "end": "2026-11-21T17:00:00.000",
-   "link": "https://leekduck.com/events/november-communityday2026/",
-   "spawns": [
-    "Pawniard"
-   ],
-   "bonuses": [
-    "Increased Spawns",
-    "1/4 Egg Hatch Distance",
-    "3-hour Incense",
-    "1-hour Lures*",
-    "2x Catch Candy",
-    "2x Chance for Trainers level 31 and up to receive Candy XL from catching Pokémon",
-    "One additional Special Trade can be made for a maximum of two for the day*",
-    "Trades made will require 50% less Stardust*"
-   ],
-   "notes": [
-    "The reduced Egg Hatch Distance applies to Eggs placed in an Incubator during the event.",
-    "* While most bonuses are only active from 2:00 p.m. to 5:00 p.m. local time, these bonuses will be active from 2:00 p.m. to 9:00 p.m. local time.",
-    "The three-hour Incense bonus excludes Daily Adventure Incense and the one-hour Lure bonus excludes Golden Lure Modules."
-   ],
-   "shinies": [
-    "Pawniard",
-    "Bisharp",
-    "Kingambit"
-   ]
+   "name": "Twitch Drops for 2027 Pokémon Latin America International Championships",
+   "type": "twitch-drops",
+   "start": "2026-11-20T12:00:00.000Z",
+   "end": "2026-11-22T23:00:00.000Z",
+   "link": "https://leekduck.com/events/pokemon-latin-america-international-championships-2027-timed-research-twitch-drops/"
   },
   {
    "name": "Dynamax Espurr during Max Monday",
@@ -239,6 +156,13 @@
    "start": "2026-11-30T06:00:00.000",
    "end": "2026-11-30T21:00:00.000",
    "link": "https://leekduck.com/events/max-mondays-2026-11-30/"
+  },
+  {
+   "name": "Max Battle Day",
+   "type": "max-battles",
+   "start": "2026-12-05T14:00:00.000",
+   "end": "2026-12-05T17:00:00.000",
+   "link": "https://leekduck.com/events/max-battle-day-december-2026/"
   }
  ]
 }

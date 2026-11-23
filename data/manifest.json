@@ -1,16 +1,16 @@
 {
  "schema": 1,
- "generated": "2026-11-16T02:33:01Z",
+ "generated": "2026-11-23T03:30:03Z",
  "gamedata": {
   "file": "gamedata.json",
-  "bytes": 1621162,
-  "sha256": "887a9d6ab409f55e3ab91f6d073cfcd2c91d9dafd64eec7b2fd53f6b4d4b433d",
+  "bytes": 1622102,
+  "sha256": "dd18a2395b0c070066c145b94dbd82718000edb5accca2eac20252b2b032b94f",
   "meta": {
-   "generatedAt": "2026-11-16T02:33Z",
+   "generatedAt": "2026-11-23T03:30Z",
    "pvpoke": {
     "ref": "master",
-    "timestamp": "2026-11-12 03:17:57",
-    "sha256": "dff1f13b501c853ec57139cd23c6979b21f671672baa9a9b3085dc1e5377bd52",
+    "timestamp": "2026-11-20 17:36:49",
+    "sha256": "3457459b4431a712050bb4f7b93955075cbdc2578270d30f1c84f299ac4a1d93",
     "license": "MIT (PvPoke)"
    },
    "gameMaster": {
@@ -24,9 +24,9 @@
  },
  "events": {
   "file": "events.json",
-  "bytes": 7818,
-  "sha256": "aa76143c06e65115ec18de4df112c82d78e981281a14bb776e980334925ee3db",
-  "updated": "2026-11-16T02:33:01Z",
-  "count": 26
+  "bytes": 5376,
+  "sha256": "ac1daa2db3230759fa214363750e405d645295189400ae33b4e0e8cc1696e6c5",
+  "updated": "2026-11-23T03:30:03Z",
+  "count": 20
  }
 }

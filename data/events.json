@@ -1,6 +1,6 @@
 {
  "source": "LeekDuck via ScrapedDuck",
- "updated": "2026-11-23T03:30:03Z",
+ "updated": "2026-11-30T03:56:17Z",
  "events": [
   {
    "name": "Twilight Trails",
@@ -24,24 +24,6 @@
    "link": "https://leekduck.com/events/go-pass-november-2026/"
   },
   {
-   "name": "Cresselia and Darkrai in 5-star Raid Battles",
-   "type": "raid-battles",
-   "start": "2026-11-16T06:00:00.000",
-   "end": "2026-11-24T22:00:00.000",
-   "link": "https://leekduck.com/events/cresselia-darkrai-in-5-star-raid-battles-november-2026/",
-   "bosses": []
-  },
-  {
-   "name": "Mega Banette in Mega Raids",
-   "type": "raid-battles",
-   "start": "2026-11-16T06:00:00.000",
-   "end": "2026-11-24T22:00:00.000",
-   "link": "https://leekduck.com/events/mega-banette-in-mega-raids-november-2026/",
-   "bosses": [
-    "Mega Banette"
-   ]
-  },
-  {
    "name": "Shadow Tornadus (Incarnate Forme) in Shadow Raids",
    "type": "raid-battles",
    "start": "2026-11-16T06:00:00.000",
@@ -52,13 +34,6 @@
    ]
   },
   {
-   "name": "Dynamax Trails",
-   "type": "event",
-   "start": "2026-11-16T10:00:00.000",
-   "end": "2026-11-23T20:00:00.000",
-   "link": "https://leekduck.com/events/dynamax-trails-2026/"
-  },
-  {
    "name": "Pokémon GO and Duolingo Timed Research",
    "type": "timed-research",
    "start": "2026-11-17T10:00:00.000",
@@ -66,39 +41,11 @@
    "link": "https://leekduck.com/events/duolingo-timed-research-2026/"
   },
   {
-   "name": "Ultra League, Master League: Mega Edition, and 2026 GO LAIC Cup | Twilight Trails",
-   "type": "go-battle-league",
-   "start": "2026-11-18T21:00:00.000Z",
-   "end": "2026-11-25T21:00:00.000Z",
-   "link": "https://leekduck.com/events/gbl-twilight-trails_ultra-league_master-league-mega-edition_2026-go-laic-cup/"
-  },
-  {
-   "name": "Twitch Drops for 2027 Pokémon Latin America International Championships",
-   "type": "twitch-drops",
-   "start": "2026-11-20T12:00:00.000Z",
-   "end": "2026-11-22T23:00:00.000Z",
-   "link": "https://leekduck.com/events/pokemon-latin-america-international-championships-2027-timed-research-twitch-drops/"
-  },
-  {
-   "name": "Dynamax Espurr during Max Monday",
-   "type": "max-mondays",
-   "start": "2026-11-23T06:00:00.000",
-   "end": "2026-11-23T21:00:00.000",
-   "link": "https://leekduck.com/events/max-mondays-2026-11-23/"
-  },
-  {
    "name": "Twilight Wishes",
    "type": "event",
    "start": "2026-11-24T10:00:00.000",
    "end": "2026-11-30T20:00:00.000",
    "link": "https://leekduck.com/events/twilight-wishes-2026/"
-  },
-  {
-   "name": "Master League and Mega Catch Cup: Great League Edition | Twilight Trails",
-   "type": "go-battle-league",
-   "start": "2026-11-24T21:00:00.000Z",
-   "end": "2026-12-01T21:00:00.000Z",
-   "link": "https://leekduck.com/events/gbl-twilight-trails_master-league_mega-catch-cup-great-league-edition/"
   },
   {
    "name": "Deoxys (Normal, Defense, Attack, and Speed Formes) in 5-star Raid Battles",
@@ -124,33 +71,6 @@
    ]
   },
   {
-   "name": "Deoxys (Normal, Defense, Attack, and Speed Formes) Raid Hour",
-   "type": "raid-hour",
-   "start": "2026-11-25T18:00:00.000",
-   "end": "2026-11-25T19:00:00.000",
-   "link": "https://leekduck.com/events/raidhour20261125/"
-  },
-  {
-   "name": "Noibat Spotlight Hour",
-   "type": "pokemon-spotlight-hour",
-   "start": "2026-11-26T18:00:00.000",
-   "end": "2026-11-26T19:00:00.000",
-   "link": "https://leekduck.com/events/pokemonspotlighthour2026-11-26/",
-   "spawns": [
-    "Noibat"
-   ],
-   "bonuses": [
-    "2× Catch Candy"
-   ]
-  },
-  {
-   "name": "Clefable Super Mega Raid Day",
-   "type": "raid-day",
-   "start": "2026-11-28T14:00:00.000",
-   "end": "2026-11-28T17:00:00.000",
-   "link": "https://leekduck.com/events/clefable-super-mega-raid-day-2026/"
-  },
-  {
    "name": "Dynamax Cryogonal during Max Monday",
    "type": "max-mondays",
    "start": "2026-11-30T06:00:00.000",
@@ -158,11 +78,250 @@
    "link": "https://leekduck.com/events/max-mondays-2026-11-30/"
   },
   {
-   "name": "Max Battle Day",
+   "name": "Tropical Paradise",
+   "type": "event",
+   "start": "2026-12-01T10:00:00.000",
+   "end": "2026-12-07T20:00:00.000",
+   "link": "https://leekduck.com/events/tropical-paradise-2026/"
+  },
+  {
+   "name": "GO Pass: December",
+   "type": "go-pass",
+   "start": "2026-12-01T10:00:00.000",
+   "end": "2027-01-05T10:00:00.000",
+   "link": "https://leekduck.com/events/go-pass-december-2026/"
+  },
+  {
+   "name": "Daydream Destinations",
+   "type": "season",
+   "start": "2026-12-01T10:00:00.000",
+   "end": "2027-03-01T10:00:00.000",
+   "link": "https://leekduck.com/events/season-25-daydream-destinations/"
+  },
+  {
+   "name": "Great League: Mega Edition, Ultra League: Mega Edition, and Master League: Mega Edition | Daydream Destinations",
+   "type": "go-battle-league",
+   "start": "2026-12-01T21:00:00.000Z",
+   "end": "2026-12-08T21:00:00.000Z",
+   "link": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition-split-1/"
+  },
+  {
+   "name": "Mega Slowbro in Mega Raids",
+   "type": "raid-battles",
+   "start": "2026-12-02T06:00:00.000",
+   "end": "2026-12-08T22:00:00.000",
+   "link": "https://leekduck.com/events/mega-slowbro-in-mega-raids-december-2026/",
+   "bosses": [
+    "Mega Slowbro"
+   ]
+  },
+  {
+   "name": "Regidrago in 5-star Raid Battles",
+   "type": "raid-battles",
+   "start": "2026-12-02T06:00:00.000",
+   "end": "2026-12-08T22:00:00.000",
+   "link": "https://leekduck.com/events/regidrago-in-5-star-raid-battles-december-2026/",
+   "bosses": [
+    "Regidrago"
+   ]
+  },
+  {
+   "name": "Shadow Dialga in Shadow Raids",
+   "type": "raid-battles",
+   "start": "2026-12-02T06:00:00.000",
+   "end": "2027-01-05T22:00:00.000",
+   "link": "https://leekduck.com/events/shadow-dialga-in-shadow-raids-december-2026/",
+   "bosses": [
+    "Dialga"
+   ]
+  },
+  {
+   "name": "Regidrago Raid Hour",
+   "type": "raid-hour",
+   "start": "2026-12-02T18:00:00.000",
+   "end": "2026-12-02T19:00:00.000",
+   "link": "https://leekduck.com/events/raidhour20261202/"
+  },
+  {
+   "name": "Wimpod Spotlight Hour",
+   "type": "pokemon-spotlight-hour",
+   "start": "2026-12-03T18:00:00.000",
+   "end": "2026-12-03T19:00:00.000",
+   "link": "https://leekduck.com/events/pokemonspotlighthour2026-12-03/",
+   "spawns": [
+    "Wimpod"
+   ],
+   "bonuses": [
+    "2× Transfer Candy"
+   ]
+  },
+  {
+   "name": "Gigantamax Inteleon Max Battle Day",
    "type": "max-battles",
    "start": "2026-12-05T14:00:00.000",
    "end": "2026-12-05T17:00:00.000",
-   "link": "https://leekduck.com/events/max-battle-day-december-2026/"
+   "link": "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-2026/"
+  },
+  {
+   "name": "Dynamax Deino during Max Monday",
+   "type": "max-mondays",
+   "start": "2026-12-07T06:00:00.000",
+   "end": "2026-12-07T21:00:00.000",
+   "link": "https://leekduck.com/events/max-mondays-2026-12-07/"
+  },
+  {
+   "name": "Pokémon Champions Celebration Event 2026",
+   "type": "event",
+   "start": "2026-12-08T10:00:00.000",
+   "end": "2026-12-14T20:00:00.000",
+   "link": "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+  },
+  {
+   "name": "Great League: Mega Edition and Mountain Cup: Great League Edition | Daydream Destinations",
+   "type": "go-battle-league",
+   "start": "2026-12-08T21:00:00.000Z",
+   "end": "2026-12-15T21:00:00.000Z",
+   "link": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_mountain-cup-great-league-edition/"
+  },
+  {
+   "name": "Mega Gengar in Mega Raids",
+   "type": "raid-battles",
+   "start": "2026-12-09T06:00:00.000",
+   "end": "2026-12-15T22:00:00.000",
+   "link": "https://leekduck.com/events/mega-gengar-in-mega-raids-december-2026/",
+   "bosses": [
+    "Mega Gengar"
+   ]
+  },
+  {
+   "name": "Pokémon Champions Celebration 5-star Raid Battles",
+   "type": "raid-battles",
+   "start": "2026-12-09T06:00:00.000",
+   "end": "2026-12-15T22:00:00.000",
+   "link": "https://leekduck.com/events/pokemon-champions-celebration-5-star-raid-battles-december-2026/",
+   "bosses": [
+    "Latias",
+    "Latios",
+    "Heatran",
+    "Cobalion",
+    "Terrakion",
+    "Virizion",
+    "Regieleki",
+    "Regidrago"
+   ]
+  },
+  {
+   "name": "Unannounced Raid Hour",
+   "type": "raid-hour",
+   "start": "2026-12-09T18:00:00.000",
+   "end": "2026-12-09T19:00:00.000",
+   "link": "https://leekduck.com/events/raidhour20261209/"
+  },
+  {
+   "name": "Starly Spotlight Hour",
+   "type": "pokemon-spotlight-hour",
+   "start": "2026-12-10T18:00:00.000",
+   "end": "2026-12-10T19:00:00.000",
+   "link": "https://leekduck.com/events/pokemonspotlighthour2026-12-10/",
+   "spawns": [
+    "Starly"
+   ],
+   "bonuses": [
+    "2× Catch Stardust"
+   ]
+  },
+  {
+   "name": "Minior Showers: Geminids 2026",
+   "type": "event",
+   "start": "2026-12-11T17:00:00.000",
+   "end": "2026-12-16T23:59:00.000",
+   "link": "https://leekduck.com/events/minior-showers-geminids-2026/"
+  },
+  {
+   "name": "December Community Day 2026",
+   "type": "community-day",
+   "start": "2026-12-12T14:00:00.000",
+   "end": "2026-12-13T17:00:00.000",
+   "link": "https://leekduck.com/events/december-communityday2026/",
+   "spawns": [
+    "Vulpix",
+    "Alolan Vulpix",
+    "Grookey",
+    "Scorbunny",
+    "Lechonk",
+    "Tinkatink",
+    "Piplup",
+    "Zorua",
+    "Pawniard",
+    "Sobble",
+    "Nickit",
+    "Frigibax",
+    "Gible",
+    "Deino"
+   ],
+   "bonuses": [
+    "Increased Spawns",
+    "2x XP for catching Pokémon",
+    "2x Stardust for catching Pokémon",
+    "1/2 Hatch Distance when Eggs are placed into Incubators during the event period",
+    "2x Catch Candy",
+    "2x Chance for Trainers level 31 and up to receive Candy XL from catching Pokémon",
+    "3-hour Incense**",
+    "1-hour Lures*",
+    "Up to two Special Trades can be made per day*",
+    "Trades made will require 50% less Stardust*"
+   ],
+   "notes": [
+    "* While most bonuses are only active on December 12 and 13 from 2:00 p.m. to 5:00 p.m. local time, these bonuses will be active from Saturday, December 12, at 9:00 a.m. to Sunday, December 13, at 9:00 p.m. local time.",
+    "** The three-hour Incense bonus excludes Daily Adventure Incense."
+   ],
+   "shinies": [
+    "Vulpix",
+    "Ninetales",
+    "Alolan Vulpix",
+    "Alolan Ninetales",
+    "Grookey",
+    "Thwackey",
+    "Rillaboom",
+    "Scorbunny",
+    "Raboot",
+    "Cinderace",
+    "Lechonk",
+    "Oinkologne",
+    "Oinkologne",
+    "Tinkatink",
+    "Tinkatuff",
+    "Tinkaton",
+    "Piplup",
+    "Prinplup",
+    "Empoleon",
+    "Zorua",
+    "Zoroark",
+    "Pawniard",
+    "Bisharp",
+    "Kingambit",
+    "Sobble",
+    "Drizzile",
+    "Inteleon",
+    "Nickit",
+    "Thievul",
+    "Frigibax",
+    "Arctibax",
+    "Baxcalibur",
+    "Gible",
+    "Gabite",
+    "Garchomp",
+    "Deino",
+    "Zweilous",
+    "Hydreigon"
+   ]
+  },
+  {
+   "name": "Dynamax Eevee during Max Monday",
+   "type": "max-mondays",
+   "start": "2026-12-14T06:00:00.000",
+   "end": "2026-12-14T21:00:00.000",
+   "link": "https://leekduck.com/events/max-mondays-2026-12-14/"
   }
  ]
 }
